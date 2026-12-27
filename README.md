@@ -1,10 +1,10 @@
-# 📊 Indian Startup Funding Analysis
+# Indian Startup Funding Analysis
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes Indian startup funding data to uncover investment trends, top-funded sectors, leading investors, and funding patterns across India. The dataset was cleaned and analyzed using Python (Pandas, NumPy), and an interactive dashboard was developed in Power BI to present key business insights through visualizations.
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze startup funding trends.
 - Identify top-funded sectors.
@@ -12,7 +12,7 @@ This project analyzes Indian startup funding data to uncover investment trends, 
 - Study yearly funding patterns.
 - Build an interactive Power BI dashboard.
 
-## 📂 Dataset
+##  Dataset
 
 - Dataset: Kaggle-Indian Startup Funding Dataset
 - Source: https://www.kaggle.com/datasets/madhans17/indian-startups-funding
@@ -20,7 +20,7 @@ This project analyzes Indian startup funding data to uncover investment trends, 
 - Columns: 10
 - Format: Excel (.xlsx)
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - Python
 - Pandas
@@ -33,7 +33,7 @@ This project analyzes Indian startup funding data to uncover investment trends, 
 - Power BI
 - Jupyter Notebook
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 1. Data Collection
 2. Data Cleaning
@@ -42,7 +42,7 @@ This project analyzes Indian startup funding data to uncover investment trends, 
 5. Power BI Dashboard
 6. Business Insights
 
-## 📈 Power BI Dashboard
+##  Power BI Dashboard
 
 An interactive Power BI dashboard was created to visualize startup funding trends and support data-driven insights.
 
@@ -57,7 +57,7 @@ An interactive Power BI dashboard was created to visualize startup funding trend
 #### 📌 Year-wise Funding Trend
 ![Yearwise funding trend](Dashboard_Visuals/YearlyInvestmentTrend.jpg)
 
-## 💡 Key Insights
+##  Key Insights
 
 - Identified the top-funded startup industries in India.
 - Analyzed funding trends across different years.
@@ -65,11 +65,10 @@ An interactive Power BI dashboard was created to visualize startup funding trend
 - Identified the most active investors and funding rounds.
 - Developed an interactive Power BI dashboard to visualize startup funding trends and support data-driven decision-making.
 
-- ## 👨‍💻 Author
+- ##  Author
 
 **Vivek Jadhav**
 
-- 📧 Email: vivekjd00@gmail.com
+- Email: vivekjd00@gmail.com
 
 
--Updated README with professional project documentation.
